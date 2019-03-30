@@ -12,3 +12,9 @@ This modle is a SQLlist with Data Tool.
 * SELECT_USER_INFO **用于查询User表中指定token的用户信息**
 * SELECT_RANK_INFO **通过rank_token查询指定排行榜信息**
 
+=================================================================
+## 基础查询类
+
+
+
+
